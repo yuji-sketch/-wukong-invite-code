@@ -1,0 +1,11 @@
+{
+  "wukong": {
+    "invite_code_timeout_minutes": 7,
+    "check_interval_seconds": 0
+  },
+  "notification": {
+    "send_to_dingtalk": false,
+    "copy_to_clipboard": true,
+    "notify_all": false
+  }
+}
